@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>Aapke liye</title>
+<meta name="claude:search" content="A private apology written in Hinglish as a small hardcover book. The cover opens like a real book, three pages follow with key phrases highlighted, and the last page ends with a love you message. Nothing asks for a reply.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ek chhoti si kitaab 🤍">
+<meta name="color-scheme" content="light only">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aapke liye">
+<meta property="og:description" content="Ek chhoti si kitaab 🤍">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aapke liye">
+<meta name="twitter:description" content="Ek chhoti si kitaab 🤍">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--desk1:#2a1f24;--desk2:#4a3340;--paper:#fbf4e6;--paper2:#f1e6cf;--ink:#3a2f33;--soft:#8a7a74;--rule:#d9c9ad;}
+html,body{height:100%;margin:0;overflow:hidden;}
+body{background:radial-gradient(ellipse at 50% 30%,var(--desk2),var(--desk1));font-family:Georgia,"Noto Serif","Times New Roman",serif;color:var(--ink);}
+.stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem;padding:1rem;}
+.book{position:relative;width:min(88vw,25rem);height:min(66vh,34rem);perspective:2200px;}
+.sheet{position:absolute;inset:0;background-color:#fbf4e6;background-image:linear-gradient(90deg,var(--paper2) 0,var(--paper) 7%,var(--paper) 100%);border-radius:.3rem .7rem .7rem .3rem;
+box-shadow:0 14px 34px rgba(0,0,0,.45),inset 3px 0 6px rgba(0,0,0,.12);transform-origin:left center;transform:rotateY(0);
+transition:transform 1.3s cubic-bezier(.5,.05,.2,1),box-shadow 1.3s,opacity 0s,visibility 0s;backface-visibility:hidden;-webkit-backface-visibility:hidden;cursor:pointer;
+display:flex;flex-direction:column;justify-content:center;padding:2.2rem 1.8rem 3.2rem 2.4rem;box-sizing:border-box;}
+.sheet.flip{transform:rotateY(-165deg);opacity:0;visibility:hidden;transition:transform 1.3s cubic-bezier(.5,.05,.2,1),box-shadow 1.3s,opacity 0s linear .65s,visibility 0s linear .65s;box-shadow:0 0 0 rgba(0,0,0,0);pointer-events:none;}
+.sheet::before{content:"";position:absolute;inset:.9rem .9rem .9rem 1.5rem;border:1px solid var(--rule);border-radius:.3rem;pointer-events:none;}
+.sheet h1{font-weight:400;font-size:1.9rem;line-height:1.25;margin:0 0 1.4rem;}
+.sheet p{font-size:1.12rem;line-height:1.9;margin:0 0 1.1rem;}
+.sheet:not(#cv){justify-content:flex-start;padding:1.7rem 1.6rem 3.2rem 3.4rem;background-color:#fbf4e6;background-image:linear-gradient(90deg,transparent 2.7rem,rgba(215,85,85,.4) 2.7rem,rgba(215,85,85,.4) calc(2.7rem + 1px),transparent calc(2.7rem + 1px)),repeating-linear-gradient(180deg,transparent 0,transparent calc(1.7rem - 1px),rgba(80,130,205,.3) calc(1.7rem - 1px),rgba(80,130,205,.3) 1.7rem),linear-gradient(90deg,var(--paper2) 0,var(--paper) 7%,var(--paper) 100%);}
+.sheet:not(#cv)::before{display:none;}
+.sheet:not(#cv) h1{font-size:1.45rem;line-height:1.7rem;margin:0 0 1.7rem;}
+.sheet:not(#cv) p{font-size:1.05rem;line-height:1.7rem;margin:0 0 1.7rem;}
+.sheet:not(#cv) p.love{font-size:1.5rem;line-height:1.7rem;margin:0;}
+.pg{position:absolute;bottom:1.3rem;left:0;right:0;text-align:center;font-size:.85rem;color:var(--soft);}
+.sheet.on:not(#cv) h1,.sheet.on:not(#cv) p{animation:ink 1.2s ease both;animation-delay:.7s;}
+.sheet.on:not(#cv) p{animation-delay:1.1s;}
+@keyframes ink{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+mark{color:inherit;background:linear-gradient(transparent 52%,rgba(255,190,110,.8) 52%);padding:0 .12em;border-radius:.15em;}
+#p1 h1{font-style:italic;}
+#p2 h1{letter-spacing:.03em;font-size:1.7rem;}
+#p3 h1{font-weight:700;font-size:2.1rem;}
+.love{text-align:center;font-size:1.7rem;margin:1.4rem 0 0;font-style:italic;}
+.love span{display:inline-block;animation:beat 2.2s ease-in-out infinite;}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+/* cover */
+#cv{background:linear-gradient(135deg,#6b1f2e,#4a1220);border-radius:.3rem .8rem .8rem .3rem;align-items:center;text-align:center;color:#f3d9a6;
+box-shadow:0 18px 40px rgba(0,0,0,.55),inset 6px 0 10px rgba(0,0,0,.35);}
+#cv::before{inset:1rem 1rem 1rem 1.6rem;border:2px solid #d8b36a;border-radius:.4rem;}
+#cv::after{content:"";position:absolute;inset:1.5rem 1.5rem 1.5rem 2.1rem;border:1px solid rgba(216,179,106,.5);border-radius:.3rem;pointer-events:none;}
+#cv .em{font-size:3.2rem;margin-bottom:1rem;animation:beat 2.6s ease-in-out infinite;}
+#cv h1{font-size:2.3rem;font-style:italic;letter-spacing:.04em;margin:0 0 .8rem;}
+#cv .sub{font-size:1rem;margin:0;color:#e6c98f;}
+#cv .hint{position:absolute;bottom:2.3rem;left:0;right:0;font-size:.85rem;color:#e6c98f;opacity:.8;}
+.nav{display:flex;gap:.8rem;align-items:center;}
+.nav button{background:rgba(255,255,255,.08);border:1px solid rgba(255,235,210,.35);color:#f5e9d8;font:inherit;font-size:.95rem;padding:.65rem 1.3rem;border-radius:2rem;cursor:pointer;}
+.nav button[hidden]{visibility:hidden;display:inline-block;}
+button:focus-visible{outline:2px solid #f5e9d8;outline-offset:3px;}
+@media (prefers-reduced-motion:reduce){.sheet{transition:none;}.sheet.on:not(#cv) h1,.sheet.on:not(#cv) p,.love span,#cv .em{animation:none;}}
+</style>
+</head>
+<body>
+<div class="stage">
+<div class="book" id="book">
+
+<article class="sheet on" id="cv" style="z-index:4">
+<div class="em">🤍</div>
+<h1>Aapke liye</h1>
+<p class="sub">Ek chhoti si kitaab</p>
+<div class="hint">Kholne ke liye tap karo</div>
+</article>
+
+<article class="sheet" id="p1" style="z-index:3">
+<h1>Sabse pehle, sorry 🥀</h1>
+<p>Maine aapko <mark>bahut hurt kiya</mark>. Ye main maanta hoon, <mark>bina kisi bahane ke</mark>.</p>
+<div class="pg">1 / 3</div>
+</article>
+
+<article class="sheet" id="p2" style="z-index:2">
+<h1>Aap chup rahi 🌧️</h1>
+<p>Mujhe pata hai aap sab kuch <mark>andar hi andar</mark> sehti rahi aur kisi se kuch kaha nahi. Ye soch kar mujhe <mark>bahut bura</mark> lagta hai.</p>
+<div class="pg">2 / 3</div>
+</article>
+
+<article class="sheet" id="p3" style="z-index:1">
+<h1>Galti meri thi.</h1>
+<p>Aapki nahi. Kabhi bhi nahi. <mark>Aapka dard mere liye matter karta hai.</mark> 🌷</p>
+<p>Main chahta hun ki aap phir se muskurao, aur is baar main aapki <mark>rone ki nahi, muskurane ki wajah</mark> banoon.</p>
+<p class="love"><mark>Love you</mark> <span>❤️</span></p>
+<div class="pg">3 / 3</div>
+</article>
+
+</div>
+</div>
+<script>
+(function(){
+var sh=[].slice.call(document.querySelectorAll('.sheet')),n=0;
+function draw(){
+ sh.forEach(function(e,k){e.classList.toggle('flip',k<n);e.classList.toggle('on',k===n);});
+}
+function go(d){var m=n+d;if(m<0||m>=sh.length)return;n=m;draw();}
+document.getElementById('book').addEventListener('click',function(e){
+ var r=this.getBoundingClientRect();go(n===0||e.clientX-r.left>r.width*.35?1:-1);
+});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
+var x0=null;
+document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+document.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>50)go(d<0?1:-1);},{passive:true});
+draw();
+})();
+</script>
+</body>
+</html>
